@@ -98,7 +98,7 @@ var ensembleData = {
     ]
   },
   "dynamicRate9": 74.0,
-  "dynamicRate6": 57.99999999999999,
+  "dynamicRate6": 60.0,
   "votes": {
     "虎": 3.0,
     "兔": 3.0,
